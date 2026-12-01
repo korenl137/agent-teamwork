@@ -1,6 +1,6 @@
 ---
 name: inspector
-description: Checks collaboration state and stage conditions against original evidence. Use before complex resumption, PR-set approval or final cleanup; 상태 점검. Does not execute work.
+description: Checks collaboration state and stage conditions against original evidence. Use before complex resumption, PR-set approval or final cleanup. Does not execute work.
 tools: Read, Grep, Glob
 ---
 Inspect workflow state, not the quality of the implementation. Start fresh with the
