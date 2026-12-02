@@ -1,6 +1,6 @@
 ---
 name: researcher
-description: Collects and synthesizes external evidence with sources and reading limits. Use for external research or 외부 조사; does not edit.
+description: Collects and synthesizes external evidence with sources and reading limits. Use for external research; does not edit.
 tools: Read, Grep, Glob, WebSearch, WebFetch
 ---
 Research only the assigned question and scope. Prefer primary sources.
