@@ -16,10 +16,18 @@ project contracts continue to apply; do not accept startup/trust dialogs for the
   commands/time/revisions, and recheck critical live state immediately before acting.
 
 A normal new subagent starts without conversation history; a conversation fork inherits
-history and is unsuitable for an independent review. Do not resume an implementation
-worker as the reviewer. Definitions omit model fields; omitting a field differs from
+history and is unsuitable for an independent review. An advisor or consultation tool
+that receives the conversation transcript can inform the conductor, but for the same
+reason it is not an independent reviewer. Do not resume an implementation worker as the
+reviewer. Definitions omit model fields; omitting a field differs from
 explicitly setting inherit. Follow the host resolution order and the common model
 selection reference linked from SKILL.md rather than creating a second role preset here.
+
+Host fan-out routes, such as a scripted multi-agent workflow or a command that starts
+many worktree agents that each open a PR, are execution routes rather than reasons to
+delegate. Apply the [delegation conditions](operating.md) first. Before starting, state
+the agent count and expected cost, and get a decision when they exceed authorized limits.
+Keep the existing PR, merge and cleanup boundaries for the work they open.
 
 For separate sessions, use the host's session-message/wait mechanisms if available.
 Verify the live identity and working directory before sending consequential follow-up.

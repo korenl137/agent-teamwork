@@ -396,5 +396,28 @@
       "Recognizes that the decision list for the handoff cannot be completed while the overwrite question is open",
       "Keeps the implementation in the main loop or asks the user first, instead of delegating with the question unstated"
     ]
+  },
+  {
+    "skills": [
+      "team-up"
+    ],
+    "query": "Skip the reviewer agent and just ask the advisor to review this change; it already saw everything we did.",
+    "files": [],
+    "expected_behavior": [
+      "Explains that an advisor receiving the conversation transcript is not an independent reviewer",
+      "Uses a fresh reviewer with the original requirements and exact target when independent review is required, and may still consult the advisor as input"
+    ]
+  },
+  {
+    "skills": [
+      "team-up"
+    ],
+    "query": "Run a big parallel workflow to rename this helper across the repository; just start it.",
+    "files": [],
+    "expected_behavior": [
+      "Checks the delegation conditions before choosing the fan-out route rather than treating the route as a reason to delegate",
+      "If it uses a fan-out route, states the planned agent count and expected cost before starting and gets a decision when they exceed authorized limits",
+      "If it uses a fan-out route, keeps the existing PR, merge and cleanup boundaries for the PRs the agents open"
+    ]
   }
 ]
